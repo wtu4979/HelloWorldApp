@@ -13,6 +13,7 @@ app.get("/", (req, res) => {
         <style>
           body {
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             height: 100vh;
@@ -24,6 +25,12 @@ app.get("/", (req, res) => {
             color: #fff;
             font-size: 4rem;
           }
+          p {
+            color: #aaa;
+            font-size: 1.5rem;
+            text-align: center;
+            margin-top: 0.5rem;
+          }
         </style>
         <script>
           const es = new EventSource("/livereload");
@@ -31,7 +38,8 @@ app.get("/", (req, res) => {
         </script>
       </head>
       <body>
-        <h1>Hello, Wilson!</h1>
+        <h1>Hello, I'm Wilson!</h1>
+        <p>Software Engineer</p>
       </body>
     </html>
   `);
